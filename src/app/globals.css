@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #151515;
+  --color-primary-light: #2a2a2a;
+  --color-accent: #D4AF37;
+  --color-accent-light: #e8c94a;
+  --color-emerald-deep: #0F4C3A;
+  --color-emerald-light: #1a6b50;
+  --color-bg-white: #FFFFFF;
+  --color-bg-soft: #F9F9F9;
+  --color-bg-dark: #111111;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+}

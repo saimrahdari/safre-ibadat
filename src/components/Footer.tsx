@@ -19,7 +19,7 @@ export default function Footer() {
           </div>
 
           <a
-            href="https://wa.me/923445863686"
+              href="https://wa.me/923345060856"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-accent hover:bg-accent-light text-primary font-semibold px-6 py-3 rounded-md transition-all duration-300 shadow-md hover:shadow-lg"

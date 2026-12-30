@@ -11,10 +11,10 @@ export default function Footer() {
           <div className="text-center">
             <p className="text-sm mb-1">Contact us:</p>
             <a
-              href="tel:03445863686"
+              href="tel:03345060856"
               className="text-white/80 hover:text-accent transition-colors text-sm"
             >
-              0344 5863686
+              0334 5060856
             </a>
           </div>
 

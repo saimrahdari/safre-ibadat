@@ -20,7 +20,7 @@ export default function Hero() {
           Premium Hajj &amp; Umrah services with decades of trust, comfort, and spiritual excellence.
         </p>
         <a
-          href="https://wa.me/923445863686"
+          href="https://wa.me/923345060856"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block bg-accent hover:bg-accent-light text-primary font-semibold px-8 py-4 rounded-md text-lg transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5"
